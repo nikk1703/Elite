@@ -1,0 +1,8 @@
+{
+  "name": "EliteFit Gym Pro",
+  "description": "A high-performance fitness application featuring state-of-the-art training facilities, professional trainers, and an AI-powered workout generator using Gemini technology.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
